@@ -1,1 +1,3 @@
 Welcome to the idempiere-installation-script wiki! See more...
+
+first commit
